@@ -18,3 +18,12 @@ Durante la semana del 13 de abril los roles fueron:
 Bonomo Maria Florencia: scrum master. 
 Callero Tatiana Paola: desarrollador.
 Rodríguez Marcelo Carlos: desarrollador.
+
+Durante la semana del 20 de abril los roles fueron: 
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: desarrollador. 
+Rodríguez Marcelo Carlos: scrum master.
+
+El día 22 de abril se junto el equipo para hacer las modificaciones correspondientes a las respuestas de los ayudantes.
+
+El dia 23 de abril se junto el equipo para finalizar el modelado de datos y subir las historias de usuario al Pivotal Tracker. Junto con la reentrega de la entrega 1.
