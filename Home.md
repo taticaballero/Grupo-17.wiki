@@ -27,3 +27,5 @@ Rodríguez Marcelo Carlos: scrum master.
 El día 22 de abril se junto el equipo para hacer las modificaciones correspondientes a las respuestas de los ayudantes.
 
 El dia 23 de abril se junto el equipo para finalizar el modelado de datos y subir las historias de usuario al Pivotal Tracker. Junto con la reentrega de la entrega 1.
+
+El dia 24 de abril el equipo se junto con los ayudantes, en la consulta se llevo acabo la explicación de El Plan de Gestión de Proyecto, documento que será entregado el 8 de mayo.
