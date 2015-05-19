@@ -24,3 +24,22 @@ Bonomo Maria Florencia: desarrollador.
 Callero Tatiana Paola: desarrollador. 
 Rodríguez Marcelo Carlos: scrum master.
 
+Durante la semana del 27 de abril los roles fueron:
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: scrum master.
+Rodríguez Marcelo Carlos: desarrollador.
+
+Durante la semana del 4 de mayo los roles fueron:
+Bonomo Maria Florencia: scrum master. 
+Callero Tatiana Paola: desarrollador.
+Rodríguez Marcelo Carlos: desarrollador.
+
+Durante la semana del 11 de mayo los roles fueron: 
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: desarrollador. 
+Rodríguez Marcelo Carlos: scrum master.
+
+Durante la semana del 18 de mayo los roles fueron:
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: scrum master.
+Rodríguez Marcelo Carlos: desarrollador.
