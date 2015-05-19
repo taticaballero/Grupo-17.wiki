@@ -22,6 +22,30 @@ El 17 de Abril a las 13:30pm se llevo a cabo una renunion entre los integrantes 
 
 El día 22 de abril se junto el equipo para hacer las modificaciones correspondientes a las respuestas de los ayudantes.
 
-El dia 23 de abril se junto el equipo para finalizar el modelado de datos y subir las historias de usuario al Pivotal Tracker. Junto con la reentrega de la entrega 1.
+El día 23 de abril se junto el equipo para finalizar el modelado de datos y subir las historias de usuario al Pivotal Tracker. Junto con la reentrega de la entrega 1.
 
-El dia 24 de abril a las 12:00pm el equipo se junto con los ayudantes, en la consulta se llevo acabo la explicación de El Plan de Gestión de Proyecto, documento que será entregado el 8 de mayo.
+El día 24 de abril a las 12:00pm el equipo se junto con los ayudantes, en la consulta se llevo acabo la explicación de El Plan de Gestión de Proyecto, documento que será entregado el 7 de mayo.
+
+El día 27 de abril se reunió el equipo para comenzar con la realización del documento PGP.
+
+
+
+
+El día 7 de mayo se reunió el equipo para finalizar el documento de PGP y subir el documento al GitHub.
+
+El día 8 de mayo a las 12:00pm se llevo a cabo una reunión con los ayudantes en la cual se trataron los siguientes temas:
+*Los ayudantes realizaron una explicación detallada de como debería completarse el documento de riesgos.
+
+El día 11 de mayo se reunió el equipo para comenzar con el documento de riesgos a mostrar el 15 de mayo.
+
+El día 13 de mayo se reunió el equipo para finalizar  el documento de riesgos y ver en conjunto los riesgos realizados por cada miembro del equipo.
+
+El día 15 de mayo a las 12:00pm se llevo a cabo una reunión con los ayudantes en la cual se trataron los siguientes temas:
+*Los ayudantes realizaron una explicación detallada de como debería completarse el documento de interfaz.
+*El equipo realizó consultas sobre el documento de riesgos.
+
+El día 16 de mayo se reunió el equipo para realizar las correcciones realizadas por los ayudantes de documento de riesgos.
+
+El día 17 de mayo se reunió el equipo para finalizar el documento de riesgos y comenzar el documento de interfaz.
+
+El día 19 de mayo se reunió el equipo para continuar con el documento de interfaz y desarrollar la página web.
