@@ -14,4 +14,9 @@ La documentación obtenida al 24 de abril es:
 
 2.Diseño de Datos, versión 1.00
 
+La documentación obtenida al 8 de mayo es:
+1. PGP, versión 1.00.
+
+
+
 
