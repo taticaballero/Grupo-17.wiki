@@ -46,6 +46,7 @@ El día 15 de mayo a las 12:00pm se llevo a cabo una reunión con los ayudantes 
 
 El día 16 de mayo se reunió el equipo para realizar las correcciones realizadas por los ayudantes de documento de riesgos.
 
-El día 17 de mayo se reunió el equipo para finalizar el documento de riesgos y comenzar el documento de interfaz.
+El día 17 de mayo se reunió el equipo para finalizar el documento de riesgos y realizar las correcciones hechas por los ayudantes del documento de planificación.
 
-El día 19 de mayo se reunió el equipo para continuar con el documento de interfaz y desarrollar la página web.
+El día 19 de mayo se reunió el equipo para comenzar con el documento de interfaz y el desarrollo de la página web.
+
