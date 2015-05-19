@@ -13,6 +13,7 @@ La documentación obtenida al 24 de abril es:
    1.3. SRS
 
 2.Diseño de Datos, versión 1.00
+3.Pila de productos en el GitHub.
 
 La documentación obtenida al 8 de mayo es:
 1. PGP, versión 1.00.
