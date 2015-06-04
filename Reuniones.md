@@ -57,14 +57,15 @@ Ese mismo día el equipo termino de puntuar las historias que pertenecerían al 
 
 El día 26 de mayo se reunió el equipo para el desarrollo de la página web, realizando la parte visual de la página, con las respectivas partes de la pagina y botones. Se diseño el logo de la página a partir del logo otorgado por los ayudantes y se basaron los colores de la página en base al logo original.
 
-El día 27 de mayo re reunió el equipo para el desarrollo de la página web .
+El día 27 de mayo re reunió el equipo para el desarrollo de la página web, realizando la base de datos y cargando datos en ella para hacer las pruebas. Se realizo el listado de las subastas para que puedan visualizarse en la página.
 
-El día 28 de mayo se reunió el equipo para el desarrollo de la página web.
+El día 28 de mayo se reunió el equipo para el desarrollo de la página web, realizando los botones de busqueda por fecha de publicación, con su consulta correspondiente.
 
 El día 29 de mayo se llevo acabo una reunión con el ayudante en la cual el equipo mostró lo realizado hasta el momento, recibiendo una devolución sobre como iba la página.
+Ese día se realizó el ordenamiento de las subastas por orden alfabético.
 
-El día 1 de abril se reunió el equipo para el desarrollo de la página web realizando .
+El día 1 de abril se reunió el equipo para el desarrollo de la página web, realizando el alta de un usuario no registrado para que pueda participar de la página (registrarse).
 
 El día 2 de abril se reunió el equipo para el desarrollo de la página web realizando la busqueda de productos a través del buscador.
 
-El día 3 de abril se reunió el equipo para el desarrollo de la página web realizando el inicio de sesión como administrador.
+El día 3 de abril se reunió el equipo para el desarrollo de la página web realizando el inicio de sesión como administrador. También se realizó los filtros para la registración, es decir, se validan los datos que se van ingresando mostrando los carteles correspondientes.
