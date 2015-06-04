@@ -1,4 +1,5 @@
 Proyecto
+
 Descripción del proyecto: Este proyecto se realiza con la finalidad de realizar una página web, en la cual se llevan a cabo subastas con la metodologia Bestnid, donde el producto subastado no se adjudica al postor que más dinero haya ofrecido por él, sino que cada postor comunica por qué necesita dicho producto, y el subastador elegirá un ganador.
 
 El proyecto tiene como dueños a Julieta Calabrese y Emanuel Nucilli.
@@ -53,5 +54,3 @@ Durante la semana del 1 de junio los roles fueron:
 Bonomo Maria Florencia: desarrollador. 
 Callero Tatiana Paola: desarrollador. 
 Rodríguez Marcelo Carlos: scrum master.
-
-.
