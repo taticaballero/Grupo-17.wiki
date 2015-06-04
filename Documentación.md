@@ -1,4 +1,5 @@
 El lenguaje en el cual se va a re alizar la página será PHP.
+
 La documentación obtenida al 10 de abril es:
 
 1. Entrevista 1, versión 1.00.
@@ -16,8 +17,11 @@ La documentación obtenida al 24 de abril es:
 3.Pila de productos en el GitHub.
 
 La documentación obtenida al 8 de mayo es:
-1. PGP, versión 1.00.
+1. PGP, Revisión 1.00.
 
+La documentación obtenida al 21 de mayo es:
+1. PGP, Revisión 2.00.
+2. Riesgos, Revisión 1.00.
+3. Interfaz, Revisión 1.00.
 
-
-
+Al día 22 de mayo se tenía planificado el sprint 1.
