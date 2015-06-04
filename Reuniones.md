@@ -50,3 +50,21 @@ El día 17 de mayo se reunió el equipo para finalizar el documento de riesgos y
 
 El día 19 de mayo se reunió el equipo para comenzar con el documento de interfaz y el desarrollo de la página web.
 
+El día 21 de mayo se reunió el equipo para finalizar el documento de interfaz y se subieron los documentos de riesgos e interfaz al github.
+
+El día 22 de mayo se llevo acabo una reunión con los ayudantes en la cual se explicó el planing poker, y se realizo la puntuacion de las tres primeras historias de usuarios a realizar.
+Ese mismo día el equipo termino de puntuar las historias que pertenecerían al primer sprint.
+
+El día 26 de mayo se reunió el equipo para el desarrollo de la página web.
+
+El día 27 de mayo re reunió el equipo para el desarrollo de la página web.
+
+El día 28 de mayo se reunió el equipo para el desarrollo de la página web.
+
+El día 29 de mayo se llevo acabo una reunión con el ayudante en la cual el equipo mostró lo realizado hasta el momento, recibiendo una devolución sobre como iba la página.
+
+El día 1 de abril se reunió el equipo para el desarrollo de la página web.
+
+El día 2 de abril se reunió el equipo para el desarrollo de la página web.
+
+El día 3 de abril se reunió el equipo para el desarrollo de la página web.
