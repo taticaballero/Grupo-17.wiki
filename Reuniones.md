@@ -28,9 +28,6 @@ El día 24 de abril a las 12:00pm el equipo se junto con los ayudantes, en la co
 
 El día 27 de abril se reunió el equipo para comenzar con la realización del documento PGP.
 
-
-
-
 El día 7 de mayo se reunió el equipo para finalizar el documento de PGP y subir el documento al GitHub.
 
 El día 8 de mayo a las 12:00pm se llevo a cabo una reunión con los ayudantes en la cual se trataron los siguientes temas:
@@ -64,14 +61,21 @@ El día 28 de mayo se reunió el equipo para el desarrollo de la página web, re
 El día 29 de mayo se llevo acabo una reunión con el ayudante en la cual el equipo mostró lo realizado hasta el momento, recibiendo una devolución sobre como iba la página.
 Ese día se realizó el ordenamiento de las subastas por orden alfabético.
 
-El día 1 de abril se reunió el equipo para el desarrollo de la página web, realizando el alta de un usuario no registrado para que pueda participar de la página (registrarse).
+El día 1 de junio se reunió el equipo para el desarrollo de la página web, realizando el alta de un usuario no registrado para que pueda participar de la página (registrarse).
 
-El día 2 de abril se reunió el equipo para el desarrollo de la página web realizando la busqueda de productos a través del buscador.
+El día 2 de junio se reunió el equipo para el desarrollo de la página web realizando la busqueda de productos a través del buscador.
 
-El día 3 de abril se reunió el equipo para el desarrollo de la página web realizando el inicio de sesión como administrador. También se realizó los filtros para la registración, es decir, se validan los datos que se van ingresando mostrando los carteles correspondientes.
+El día 3 de junio se reunió el equipo para el desarrollo de la página web realizando el inicio de sesión como administrador. También se realizó los filtros para la registración, es decir, se validan los datos que se van ingresando mostrando los carteles correspondientes.
 
+El día 4 de junio se reunió el equipo para el desarrollo de la página web.
 
+El día 5 de junio se reunió el equipo con los ayudantes, realizando uns pre-demo. Ese mismo día el equipo realizó las correcciones marcadas en la pre-demo. 
 
+El día 6 de junio se llevo acabo la primer demo.
+
+El día 8 de junio se reunió el equipo para el desarrollo de la página web, realizando las correcciones de las historias de usuario rechazadas en la demo.
+
+El día 10 de junio se reunió el equipo para el desarrollo de la página web.
 
 El día 24 de junio se reunió el equipo para el dedarrollo de la página web.
 
