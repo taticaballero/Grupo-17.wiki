@@ -54,3 +54,28 @@ Durante la semana del 1 de junio los roles fueron:
 Bonomo Maria Florencia: desarrollador. 
 Callero Tatiana Paola: desarrollador. 
 Rodríguez Marcelo Carlos: scrum master.
+
+Durante la semana del 8 de junio los roles fueron:
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: scrum master.
+Rodríguez Marcelo Carlos: desarrollador.
+
+Durante la semana del 15 de junio los roles fueron:
+Bonomo Maria Florencia: scrum master. 
+Callero Tatiana Paola: desarrollador.
+Rodríguez Marcelo Carlos: desarrollador.
+
+Durante la semana del 22 de junio los roles fueron: 
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: desarrollador. 
+Rodríguez Marcelo Carlos: scrum master.
+
+Durante la semana del 29 de junio los roles fueron:
+Bonomo Maria Florencia: desarrollador. 
+Callero Tatiana Paola: scrum master.
+Rodríguez Marcelo Carlos: desarrollador.
+
+Durante la semana del 6 de julio los roles fueron:
+Bonomo Maria Florencia: scrum master. 
+Callero Tatiana Paola: desarrollador.
+Rodríguez Marcelo Carlos: desarrollador.
