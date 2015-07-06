@@ -24,4 +24,8 @@ La documentación obtenida al 21 de mayo es:
 2. Riesgos, Revisión 1.00.
 3. Interfaz, Revisión 1.00.
 
-Al día 22 de mayo se tenía planificado el sprint 1.
+Al día 22 de mayo se tenía la planificación del sprint 1.
+
+Al día 12 de junio se tenía la planificación del sprint 2.
+
+Al dia 3 de julio se tenía la planificación  del sprint 3.
