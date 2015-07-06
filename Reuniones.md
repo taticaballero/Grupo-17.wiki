@@ -69,3 +69,20 @@ El día 1 de abril se reunió el equipo para el desarrollo de la página web, re
 El día 2 de abril se reunió el equipo para el desarrollo de la página web realizando la busqueda de productos a través del buscador.
 
 El día 3 de abril se reunió el equipo para el desarrollo de la página web realizando el inicio de sesión como administrador. También se realizó los filtros para la registración, es decir, se validan los datos que se van ingresando mostrando los carteles correspondientes.
+
+
+
+
+El día 24 de junio se reunió el equipo para el dedarrollo de la página web.
+
+El día 25 de junio se reunió el equipo para el desarrollo de la página web.
+
+El día 26 de junio se llevo acabo la segunda demo.
+
+El día 29 de junio se reunió el equipo para el desarrollo de la página web, realizando las correcciones de las historias rechazadas en la demo.
+
+El día 1 de julio se reunió el equipo para el desarrollo de la página web.
+
+El día 2 de julio se reunió el equipo para el desarrollo de la página web.
+
+El día 3 de julio se llevo acabo una reunion del equipo con los ayudantes en la cual se realizó el 3 sprint y se realizaron las consultas correspondientes a las historias de usuario pertenecientes al tercer sprint.
